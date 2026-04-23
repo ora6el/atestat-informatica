@@ -1,85 +1,62 @@
-# Active Context: Next.js Starter Template
+# Active Context: Static HTML Website
 
 ## Current State
 
-**Template Status**: ✅ Ready for development
+**Website Status**: ✅ Simple static HTML site
 
-The template is a clean Next.js 16 starter with TypeScript and Tailwind CSS 4. It's ready for AI-assisted expansion to build any type of application.
+The website is a minimal plain HTML5 page with inline CSS. No frameworks, no build step, no dependencies.
 
 ## Recently Completed
 
-- [x] Base Next.js 16 setup with App Router
-- [x] TypeScript configuration with strict mode
-- [x] Tailwind CSS 4 integration
-- [x] ESLint configuration
-- [x] Memory bank documentation
-- [x] Recipe system for common features
-- [x] Simplified template - removed Google Fonts, using system fonts
+- [x] Converted from Next.js to plain HTML
+- [x] Removed all TypeScript, React, and Next.js code
+- [x] Removed build configs and dependencies
+- [x] Simplified to single `index.html` with embedded styles
 
 ## Current Structure
 
 | File/Directory | Purpose | Status |
 |----------------|---------|--------|
-| `src/app/page.tsx` | Home page | ✅ Ready |
-| `src/app/layout.tsx` | Root layout (system fonts) | ✅ Ready |
-| `src/app/globals.css` | Global styles | ✅ Ready |
+| `index.html` | Main page | ✅ Ready |
 | `.kilocode/` | AI context & recipes | ✅ Ready |
+| `AGENTS.md` | Agent instructions | ✅ Ready |
 
 ## Current Focus
 
-The template is ready. Next steps depend on user requirements:
+The website is a single static HTML file. To modify:
 
-1. What type of application to build
-2. What features are needed
-3. Design/branding preferences
+1. Edit `index.html` directly
+2. Add new HTML pages as separate `.html` files
+3. Open in browser or serve with any static file server
 
 ## Quick Start Guide
 
-### To add a new page:
+### Edit the page:
 
-Create a file at `src/app/[route]/page.tsx`:
-```tsx
-export default function NewPage() {
-  return <div>New page content</div>;
-}
-```
+Open `index.html` in any text editor and modify the HTML/CSS inside the `<style>` tag.
 
-### To add components:
+### Add a new page:
 
-Create `src/components/` directory and add components:
-```tsx
-// src/components/ui/Button.tsx
-export function Button({ children }: { children: React.ReactNode }) {
-  return <button className="px-4 py-2 bg-blue-600 text-white rounded">{children}</button>;
-}
-```
+Create a new `.html` file (e.g., `about.html`) and add your HTML content.
 
-### To add a database:
+### Serve locally:
 
-Follow `.kilocode/recipes/add-database.md`
-
-### To add API routes:
-
-Create `src/app/api/[route]/route.ts`:
-```tsx
-import { NextResponse } from "next/server";
-
-export async function GET() {
-  return NextResponse.json({ message: "Hello" });
-}
+```bash
+python -m http.server 8000
+# or
+npx serve
 ```
 
 ## Available Recipes
 
 | Recipe | File | Use Case |
 |--------|------|----------|
-| Add Database | `.kilocode/recipes/add-database.md` | Data persistence with Drizzle + SQLite |
+| Add Database | N/A | Static HTML cannot add database - consider a backend framework |
 
 ## Pending Improvements
 
-- [ ] Add more recipes (auth, email, etc.)
-- [ ] Add example components
-- [ ] Add testing setup recipe
+- [ ] Add more content pages as needed
+- [ ] Enhance styles if required
 
 ## Session History
 
@@ -87,3 +64,4 @@ export async function GET() {
 |------|---------|
 | Initial | Template created with base setup |
 | 2026-04-23 | Simplified layout - removed Google Fonts, using system fonts |
+| 2026-04-23 | Converted to plain HTML only - removed all frameworks and build configs |
